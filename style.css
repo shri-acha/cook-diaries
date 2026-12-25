@@ -7,9 +7,10 @@ body {
 
 #mb_set {
   position: fixed;
-  transform: translate(-40%,0%);
-  width: 60%;
-  height: 100%;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
   z-index: -1;
   display: none;
 }
@@ -196,4 +197,22 @@ body.dark-mode .todo_step { color: #aaa; }
 @media (prefers-color-scheme: dark) {
   body:not(.light-mode) .recipe_meta,
   body:not(.light-mode) .todo_step { color: #aaa; }
+}
+
+/* phones */
+body { margin: 0; overflow-x: hidden; }
+
+@media (max-width: 600px) {
+  .page_card {
+    width: 92%;
+    box-sizing: border-box;
+    padding-left: 5%;
+    padding-right: 5%;
+    margin-top: 1rem;
+  }
+  .middle_container { width: 100%; }
+  .recipe_body ol, .recipe_body ul { padding-left: 1.25rem; }
+  .recipe_body figure { margin: 1rem 0; }
+  .recipe_body figure img { max-height: 50vh; }
+  h2 { margin-top: 2.5rem; }
 }
